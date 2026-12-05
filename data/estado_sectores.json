@@ -1,52 +1,52 @@
 {
   "SECTOR 11": {
-    "valor": 2.32,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 2.5,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 12": {
-    "valor": 2.29,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 2.63,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 13": {
-    "valor": 1.36,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 1.05,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 13 CHOYAL": {
-    "valor": 0.98,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 1.45,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 14": {
-    "valor": 1.69,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 2.04,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 15": {
-    "valor": 1.53,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 1.19,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 16": {
-    "valor": 0.64,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 0.79,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 17": {
-    "valor": 0.75,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 0.5,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 18": {
-    "valor": 2.07,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "valor": 2.01,
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   },
   "SECTOR 19": {
     "valor": 0.5,
-    "timestamp": "05-12-2026 13:36",
-    "rssi": "-69"
+    "timestamp": "05-12-2026 13:41",
+    "rssi": "-66"
   }
 }
